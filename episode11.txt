@@ -1,0 +1,28 @@
+Felix: Welcome to Episode 11. I’m Felix, here with Jasper for Snowy TD development, creator tools, and holiday game updates. We’ll distinguish confirmed announcements from plans and untested work.
+Jasper: Our creator spotlight is Joel’s Snowy TD. These are development notes, not a claim that we’ve played a finished public game.
+Felix: Snowman’s requested animation launches a snowball, shows auto-reload, and rocks back with recoil. The test animation was added, but a Play check wasn’t confirmed.
+Jasper: A reload animation can help players read when an attack is ready; recoil can add a sense of impact. That’s our design opinion, not a playtest result.
+Felix: The notes also mention Gerard the penguin, Popsicle upgrades and blob enemies. Easy is planned with blobs only, no Spinning Stars, and King Blob at 7,500 health, with the goal that a player can win solo using only the starter.
+Jasper: But the starter wasn’t made yet and the revised waves weren’t applied. So that’s a balancing target, not a verified difficulty.
+Felix: Blob on Fire is specified at 800 health and speed 14, resisting slows and freezes until half health. Water then puts it out and its speed drops to 7. Its leak damage was undecided.
+Jasper: Snowboard Blob has a fun movement concept: squish forward with each push, lean back, then glide while slowing from speed 14 to 4 every three seconds. Health and leak damage were still open.
+Felix: Snow Leopard gameplay and later bite and targeting changes were added in Studio, but the notes say live gameplay and visuals weren’t tested. Campfire Sugar Rush is set to one-and-a-half times speed for five seconds.
+Jasper: And Aurora, a northern-lights support Legendary, was Joel’s favorite concept. It remains an idea, not a finalized unit. The interesting design thread is making each unit recognizable without giving every unit every ability.
+Felix: Next, GDevelop’s official December 21 post announces version 5.7 and a real-time 2D editor, with the game engine rendering scenes as you edit.
+Jasper: GDevelop also describes sculptable 3D terrain and water tools. Its AI agent can inspect screenshots, simulate inputs, analyze game state and test whether a gameplay task works.
+Felix: Those are the company’s stated features, not our hands-on review. It sounds promising for quicker visual iteration and testing, but we shouldn’t suggest it automatically solves every project’s bugs.
+Jasper: Holiday news: BIG Games’ official Update 107 page identifies the next Pet Simulator 99 update as Update 108, Save Christmas!
+Felix: The page confirms that title, but the source we checked doesn’t provide Update 108’s feature list or release timing. Update 107, Christmas Luck, had Santa’s Workshop, the Mega Present and server luck, elf-house rooms, trees and ornaments, sleigh drops, a Winter Pass and other features. Those are Update 107 details, not promises about Update 108.
+Jasper: Roblox’s official event listing says RIVALS participates in Giftsplosion with special tasks, free rewards and an event badge, and lists dates December 17 through December 31, 2026.
+Felix: We’ll leave unlisted task and reward specifics to the event page rather than guessing.
+Jasper: Jackbox Games’ December 10 patch notes say Party Pack 12 received 20 percent more content across all five games, improved visuals and sound effects, and quality-of-life fixes.
+Felix: The notes call out clearer room-code text in Idol Factions; MegaPals algorithm refinement and a Round 3 crash fix; an early exit from a moderation timer; improved Hyperface image-filter stability; and performance fixes. They don’t itemize all the additional content.
+Jasper: Hotline Trivia. Lock your answers. Question one: King Blob’s planned HP? A, 750; B, 7,500; C, 75,000; D, 800.
+Felix: Locked. It’s B, 7,500, as specified in the Easy-mode plan—not a tested balance result.
+Jasper: Question two: what editor did GDevelop 5.7 announce? A, real-time 2D; B, voice-only; C, console-only; D, tournament editor.
+Felix: Locked: A, real-time 2D editing.
+Jasper: Question three: what content increase did Jackbox announce for Party Pack 12? A, 5%; B, 12%; C, 20%; D, 50%.
+Felix: Locked: C, 20 percent. One point each. I have two and Jasper has one, so Felix wins this round.
+Jasper: Quick recap: Snowy TD has distinctive animation and enemy concepts, with several tests and balance choices still outstanding. GDevelop 5.7 brings real-time 2D editing, terrain and water tools, and AI gameplay testing. PS99 Update 108’s confirmed title is Save Christmas; RIVALS Giftsplosion is listed through December 31; Jackbox announced 20 percent more content across Pack 12’s five games.
+Felix: Thanks for listening to Episode 11. Keep creating, check the official notes for changes, and join us next time.
+Jasper: Take care, everyone!
